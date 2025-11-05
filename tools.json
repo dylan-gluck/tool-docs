@@ -1,5 +1,13 @@
 {
 	"tools": [
+		{ "command": "fta", "docs": true },
+		{ "command": "bun", "docs": true },
+		{ "command": "ruff", "docs": true },
+		{ "command": "pyright", "docs": true },
+		{ "command": "aws", "docs": true },
+		{ "command": "kubectl", "docs": true },
+		{ "command": "claude", "docs": true },
+		{ "command": "uv", "docs": true },
 		{ "command": "md-tree", "docs": true },
 		{ "command": "memory-bank-mcp", "docs": true },
 		{ "command": "prisma-language-server", "docs": true },
