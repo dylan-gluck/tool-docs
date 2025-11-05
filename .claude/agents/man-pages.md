@@ -1,7 +1,7 @@
 ---
 name: man-pages
 description: Specialized agent for reading Unix/Linux man pages and creating condensed tldr usage guides. Use when the user requests documentation summaries, quick reference guides, or tldr-style help for command-line tools. This agent reads man pages using the Bash tool and writes concise, practical usage guides focused on the most common use cases and important flags. Ideal for creating quick reference documentation for CLI tools.
-tools: Write, SlashCommand
+tools: Bash, Write, SlashCommand
 model: sonnet
 color: pink
 ---

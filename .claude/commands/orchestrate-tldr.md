@@ -1,7 +1,7 @@
 ---
 description: Orchestrate specialized @agent-man-pages to document all user-installed cli tools listed in tools.json. Spawns N agents in parallel to create man-page documentation, then updates tools.json to mark completed items.
 argument-hint: "[number-of-agents] [iterations]"
-allowed-tools: Bash(jq:*), Bash(head:*), Read, Task, Edit
+allowed-tools: Bash, Read, Task, Edit
 ---
 
 # Orchestrate Parallel Documentation of CLI Tools
